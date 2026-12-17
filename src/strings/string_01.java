@@ -6,7 +6,7 @@ public class string_01 {
     void main(){
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("Escribe una palabra: ");
+        System.out.println("Esscribe una palabra: ");
         String frase = sc.nextLine();
 
         System.out.println(frase.length());
